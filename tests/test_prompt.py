@@ -14,8 +14,8 @@ from coverage.tracer import CTracer
 from pexpect.popen_spawn import PopenSpawn
 from plumbum import local
 
-from copier._types import StrOrPath
-from copier._user_data import load_answersfile_data
+from physicsx.copier._types import StrOrPath
+from physicsx.copier._user_data import load_answersfile_data
 
 from .helpers import (
     BRACKET_ENVOPS,

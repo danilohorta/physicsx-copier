@@ -4,10 +4,10 @@ from textwrap import dedent
 import pytest
 from plumbum import local
 
-from copier import run_copy, run_recopy
-from copier._cli import CopierApp
-from copier._user_data import load_answersfile_data
-from copier._vcs import get_git
+from physicsx.copier import run_copy, run_recopy
+from physicsx.copier._cli import CopierApp
+from physicsx.copier._user_data import load_answersfile_data
+from physicsx.copier._vcs import get_git
 
 from .helpers import build_file_tree, git_save
 

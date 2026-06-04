@@ -6,8 +6,8 @@ import pytest
 from jinja2 import Environment
 from jinja2.ext import Extension
 
-import copier
-from copier.errors import ExtensionNotFoundError
+import physicsx.copier as copier
+from physicsx.copier.errors import ExtensionNotFoundError
 
 from .helpers import PROJECT_TEMPLATE, build_file_tree
 

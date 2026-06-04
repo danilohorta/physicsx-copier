@@ -12,8 +12,8 @@ import yaml
 from inline_snapshot import snapshot
 from plumbum import local
 
-from copier._cli import CopierApp
-from copier._user_data import load_answersfile_data
+from physicsx.copier._cli import CopierApp
+from physicsx.copier._user_data import load_answersfile_data
 
 from .helpers import COPIER_CMD, build_file_tree, git
 
@@ -548,7 +548,7 @@ Switches:
 
 
 def test_python_run() -> None:
-    cmd = [sys.executable, "-m", "copier", "--help-all"]
+    cmd = [sys.executable, "-m", "physicsx.copier", "--help-all"]
     assert subprocess.run(cmd, check=True).returncode == 0
 
 

@@ -12,7 +12,7 @@ from jinja2.exceptions import UndefinedError
 from jinja2.ext import Extension
 from jinja2.parser import Parser
 
-from copier.errors import MultipleYieldTagsError
+from physicsx.copier.errors import MultipleYieldTagsError
 
 
 @dataclass
@@ -48,7 +48,7 @@ class YieldExtension(Extension):
 
         ```pycon
         >>> from jinja2.sandbox import SandboxedEnvironment
-        >>> from copier._jinja_ext import YieldExtension, get_yield_context
+        >>> from physicsx.copier._jinja_ext import YieldExtension, get_yield_context
         >>> env = SandboxedEnvironment(extensions=[YieldExtension])
         >>> template = env.from_string(
         ...     "{% yield single_var from looped_var %}{{ single_var }}{% endyield %}"

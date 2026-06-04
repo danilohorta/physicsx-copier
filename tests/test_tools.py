@@ -5,7 +5,7 @@ from tempfile import TemporaryDirectory
 import pytest
 from poethepoet.app import PoeThePoet
 
-from copier._tools import cast_to_bool, normalize_git_path
+from physicsx.copier._tools import cast_to_bool, normalize_git_path
 
 from .helpers import git
 

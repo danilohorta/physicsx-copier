@@ -19,8 +19,8 @@ from prompt_toolkit.input.ansi_escape_sequences import REVERSE_ANSI_SEQUENCES
 from prompt_toolkit.keys import Keys
 from pytest_gitconfig.plugin import DEFAULT_GIT_USER_EMAIL, DEFAULT_GIT_USER_NAME
 
-import copier
-from copier._types import StrOrPath
+import physicsx.copier as copier
+from physicsx.copier._types import StrOrPath
 
 if TYPE_CHECKING:
     from pexpect.spawnbase import SpawnBase
@@ -40,16 +40,16 @@ DATA = {
 COPIER_CMD = local.get(
     # Allow debugging in VSCode
     # HACK https://github.com/microsoft/vscode-python/issues/14222
-    str(Path(sys.executable).parent / "copier.cmd"),
-    str(Path(sys.executable).parent / "copier"),
-    # uv installs the executable as copier.cmd in Windows
-    "copier.cmd",
-    "copier",
+    str(Path(sys.executable).parent / "physicsx-copier.cmd"),
+    str(Path(sys.executable).parent / "physicsx-copier"),
+    # uv installs the executable as physicsx-copier.cmd in Windows
+    "physicsx-copier.cmd",
+    "physicsx-copier",
 )
 
 # Executing copier this way allows to debug subprocesses using debugpy
 # See https://github.com/microsoft/debugpy/issues/596#issuecomment-824643237
-COPIER_PATH = (sys.executable, "-m", "copier")
+COPIER_PATH = (sys.executable, "-m", "physicsx.copier")
 
 # Helpers to use with tests designed for old copier bracket envops defaults
 BRACKET_ENVOPS = {

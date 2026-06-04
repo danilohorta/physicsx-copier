@@ -7,8 +7,8 @@ from pathlib import Path
 import pytest
 import yaml
 
-from copier._settings import SettingsModel
-from copier.errors import MissingSettingsWarning
+from physicsx.copier._settings import SettingsModel
+from physicsx.copier.errors import MissingSettingsWarning
 
 
 def test_default_settings() -> None:

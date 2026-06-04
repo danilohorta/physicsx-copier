@@ -2,7 +2,7 @@ import warnings
 
 import pytest
 
-import copier
+import physicsx.copier as copier
 
 from .helpers import build_file_tree
 

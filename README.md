@@ -25,13 +25,13 @@ A library and CLI app for rendering project templates.
 
 1. Install Python 3.10 or newer.
 1. Install Git 2.27 or newer.
-1. To use as a CLI app: [`pipx install copier`](https://github.com/pypa/pipx) or
-   [`uv tool install copier`](https://docs.astral.sh/uv/#tool-management)
-1. To use as a library: `pip install copier` or `conda install -c conda-forge copier`
+1. To use as a CLI app: [`pipx install physicsx-copier`](https://github.com/pypa/pipx) or
+   [`uv tool install physicsx-copier`](https://docs.astral.sh/uv/#tool-management)
+1. To use as a library: `pip install physicsx-copier`
 
 ### Homebrew formula
 
-To install the latest Copier release using
+To install the latest upstream Copier release (not this fork) using
 [its Homebrew formula](https://formulae.brew.sh/formula/copier) for macOS or Linux:
 
 ```shell
@@ -82,13 +82,13 @@ To generate a project from the template:
 - On the command-line:
 
     ```shell
-    copier copy path/to/project/template path/to/destination
+    physicsx-copier copy path/to/project/template path/to/destination
     ```
 
 - Or in Python code, programmatically:
 
     ```python
-    from copier import run_copy
+    from physicsx.copier import run_copy
 
     # Create a project from a local path
     run_copy("path/to/project/template", "path/to/destination")

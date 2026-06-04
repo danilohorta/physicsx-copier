@@ -4,8 +4,8 @@ from pathlib import Path
 
 import pytest
 
-import copier
-from copier._user_data import load_answersfile_data
+import physicsx.copier as copier
+from physicsx.copier._user_data import load_answersfile_data
 
 from .helpers import build_file_tree
 

@@ -11,8 +11,8 @@ import yaml
 from pexpect.popen_spawn import PopenSpawn
 from plumbum import local
 
-from copier import run_copy, run_update
-from copier._user_data import load_answersfile_data
+from physicsx.copier import run_copy, run_update
+from physicsx.copier._user_data import load_answersfile_data
 
 from .helpers import (
     BRACKET_ENVOPS,

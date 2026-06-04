@@ -3,7 +3,7 @@ from __future__ import annotations
 import pytest
 from plumbum import local
 
-from copier._cli import CopierApp
+from physicsx.copier._cli import CopierApp
 
 from .helpers import build_file_tree, git
 

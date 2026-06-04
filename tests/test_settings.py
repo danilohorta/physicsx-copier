@@ -8,9 +8,9 @@ from pathlib import Path
 import pytest
 import yaml
 
-from copier import Settings, load_settings, run_copy
-from copier._settings import _default_settings_path, is_trusted_repository
-from copier.errors import MissingSettingsWarning, SettingsError
+from physicsx.copier import Settings, load_settings, run_copy
+from physicsx.copier._settings import _default_settings_path, is_trusted_repository
+from physicsx.copier.errors import MissingSettingsWarning, SettingsError
 from tests.helpers import build_file_tree
 
 

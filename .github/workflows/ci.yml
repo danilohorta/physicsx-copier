@@ -104,7 +104,7 @@ jobs:
         with:
           devbox-version: ${{ env.DEVBOX_VERSION }}
           enable-cache: "true"
-      - run: devbox run -- uv run copier --version
+      - run: devbox run -- uv run physicsx-copier --version
       - run: devbox run -- uv run pre-commit run --all-files --show-diff-on-failure
       - run:
           devbox run test

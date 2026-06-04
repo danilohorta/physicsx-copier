@@ -1,8 +1,8 @@
 import pytest
 from jinja2.exceptions import UndefinedError
 
-import copier
-from copier.errors import ConfigFileError
+import physicsx.copier as copier
+from physicsx.copier.errors import ConfigFileError
 
 from .helpers import build_file_tree
 

@@ -19,10 +19,10 @@ import pytest
 import yaml
 from plumbum import CommandNotFound, local
 
-import copier
-from copier import run_copy
-from copier._types import AnyByStrDict
-from copier.errors import ForbiddenPathError, UserMessageError
+import physicsx.copier as copier
+from physicsx.copier import run_copy
+from physicsx.copier._types import AnyByStrDict
+from physicsx.copier.errors import ForbiddenPathError, UserMessageError
 
 from .helpers import (
     BRACKET_ENVOPS,

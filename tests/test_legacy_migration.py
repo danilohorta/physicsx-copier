@@ -6,9 +6,9 @@ from shutil import copytree
 import pytest
 from plumbum import local
 
-from copier import run_copy, run_update
-from copier._user_data import load_answersfile_data
-from copier.errors import UserMessageError
+from physicsx.copier import run_copy, run_update
+from physicsx.copier._user_data import load_answersfile_data
+from physicsx.copier.errors import UserMessageError
 
 from .helpers import BRACKET_ENVOPS_JSON, PROJECT_TEMPLATE, build_file_tree, git
 

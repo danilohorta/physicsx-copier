@@ -8,11 +8,11 @@ import yaml
 from jinja2.ext import Extension
 from plumbum import local
 
-from copier._cli import CopierApp
-from copier._main import run_copy, run_update
-from copier._types import AnyByStrDict
-from copier._user_data import load_answersfile_data
-from copier.errors import UnsafeTemplateError
+from physicsx.copier._cli import CopierApp
+from physicsx.copier._main import run_copy, run_update
+from physicsx.copier._types import AnyByStrDict
+from physicsx.copier._user_data import load_answersfile_data
+from physicsx.copier.errors import UnsafeTemplateError
 
 from .helpers import build_file_tree, git
 

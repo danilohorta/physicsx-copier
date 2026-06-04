@@ -1,7 +1,7 @@
 import pytest
 from plumbum import local
 
-from copier import run_copy, run_update
+from physicsx.copier import run_copy, run_update
 
 from .helpers import build_file_tree, git
 

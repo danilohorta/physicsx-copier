@@ -5,8 +5,8 @@ import pytest
 from packaging.version import Version
 from plumbum import local
 
-import copier
-from copier.errors import (
+import physicsx.copier as copier
+from physicsx.copier.errors import (
     OldTemplateWarning,
     UnknownCopierVersionWarning,
     UnsupportedVersionError,
@@ -34,7 +34,7 @@ def template_path(tmp_path_factory: pytest.TempPathFactory) -> str:
 def test_version_less_than_required(
     template_path: str, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    monkeypatch.setattr("copier.__version__", "0.0.0a0")
+    monkeypatch.setattr("physicsx.copier.__version__", "0.0.0a0")
     with pytest.raises(UnsupportedVersionError):
         copier.run_copy(template_path, tmp_path)
 
@@ -42,7 +42,7 @@ def test_version_less_than_required(
 def test_version_equal_required(
     template_path: str, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    monkeypatch.setattr("copier.__version__", "10.5.1")
+    monkeypatch.setattr("physicsx.copier.__version__", "10.5.1")
     # assert no error
     copier.run_copy(template_path, tmp_path)
 
@@ -50,7 +50,7 @@ def test_version_equal_required(
 def test_version_greater_than_required(
     template_path: str, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    monkeypatch.setattr("copier.__version__", "99.99.99")
+    monkeypatch.setattr("physicsx.copier.__version__", "99.99.99")
     # assert no error
     with pytest.warns(OldTemplateWarning):
         copier.run_copy(template_path, tmp_path)
@@ -59,7 +59,7 @@ def test_version_greater_than_required(
 def test_minimum_version_update(
     template_path: str, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    monkeypatch.setattr("copier.__version__", "11.0.0")
+    monkeypatch.setattr("physicsx.copier.__version__", "11.0.0")
     with pytest.warns(OldTemplateWarning):
         copier.run_copy(template_path, tmp_path)
 
@@ -68,15 +68,15 @@ def test_minimum_version_update(
         git("add", ".")
         git("commit", "-m", "hello world")
 
-    monkeypatch.setattr("copier.__version__", "0.0.0.post0")
+    monkeypatch.setattr("physicsx.copier.__version__", "0.0.0.post0")
     with pytest.raises(UnsupportedVersionError):
         copier.run_copy(template_path, tmp_path)
 
-    monkeypatch.setattr("copier.__version__", "10.5.1")
+    monkeypatch.setattr("physicsx.copier.__version__", "10.5.1")
     # assert no error
     copier.run_copy(template_path, tmp_path)
 
-    monkeypatch.setattr("copier.__version__", "99.99.99")
+    monkeypatch.setattr("physicsx.copier.__version__", "99.99.99")
     # assert no error
     with pytest.warns(OldTemplateWarning):
         copier.run_copy(template_path, tmp_path)
@@ -85,7 +85,7 @@ def test_minimum_version_update(
 def test_version_0_0_0_ignored(
     template_path: str, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    monkeypatch.setattr("copier._template.copier_version", lambda: Version("0.0.0"))
+    monkeypatch.setattr("physicsx.copier._template.copier_version", lambda: Version("0.0.0"))
     # assert no error
     with warnings.catch_warnings():
         warnings.simplefilter("error")
@@ -96,7 +96,7 @@ def test_version_0_0_0_ignored(
 def test_version_bigger_major_warning(
     template_path: str, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    monkeypatch.setattr("copier.__version__", "11.0.0a0")
+    monkeypatch.setattr("physicsx.copier.__version__", "11.0.0a0")
     with warnings.catch_warnings():
         warnings.simplefilter("error")
         with pytest.raises(OldTemplateWarning):

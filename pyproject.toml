@@ -1,5 +1,5 @@
 [project]
-name = "copier"
+name = "physicsx-copier"
 dynamic = ["version"]
 description = "A library for rendering project templates."
 license = { text = "MIT" }
@@ -35,12 +35,12 @@ dependencies = [
 ]
 
 [project.urls]
-homepage = "https://github.com/copier-org/copier"
-repository = "https://github.com/copier-org/copier"
-"Bug Tracker" = "https://github.com/copier-org/copier/issues"
+homepage = "https://github.com/danilohorta/physicsx-copier"
+repository = "https://github.com/danilohorta/physicsx-copier"
+"Bug Tracker" = "https://github.com/danilohorta/physicsx-copier/issues"
 
 [project.scripts]
-copier = "copier.__main__:CopierApp.run"
+physicsx-copier = "physicsx.copier.__main__:CopierApp.run"
 
 [dependency-groups]
 dev = [
@@ -72,7 +72,7 @@ docs = [
 ]
 
 [tool.poe.tasks.coverage]
-cmd = "pytest --cov-report html --cov copier copier tests"
+cmd = "pytest --cov-report html --cov physicsx.copier physicsx tests"
 help = "generate an HTML report of the coverage"
 
 [tool.poe.tasks.dev-setup]
@@ -118,7 +118,7 @@ extend-ignore = ['B028', "B904", "D105", "D107", "E501"]
 
 [tool.ruff.lint.isort]
 combine-as-imports = true
-known-first-party = ["copier"]
+known-first-party = ["physicsx"]
 
 [tool.ruff.lint.pydocstyle]
 convention = "google"
@@ -133,6 +133,9 @@ keep-runtime-typing = true
 [tool.mypy]
 strict = true
 plugins = ["pydantic.mypy"]
+# Required to map physicsx/copier/*.py to physicsx.copier.* under the
+# PEP 420 namespace package layout (no physicsx/__init__.py).
+explicit_package_bases = true
 
 [[tool.mypy.overrides]]
 module = [
@@ -146,16 +149,16 @@ ignore_missing_imports = true
 
 [[tool.mypy.overrides]]
 module = [
-  "copier._subproject",
-  "copier._template",
-  "copier._tools",
-  "copier._user_data",
-  "copier._vcs",
-  "copier.subproject",
-  "copier.template",
-  "copier.tools",
-  "copier.user_data",
-  "copier.vcs",
+  "physicsx.copier._subproject",
+  "physicsx.copier._template",
+  "physicsx.copier._tools",
+  "physicsx.copier._user_data",
+  "physicsx.copier._vcs",
+  "physicsx.copier.subproject",
+  "physicsx.copier.template",
+  "physicsx.copier.tools",
+  "physicsx.copier.user_data",
+  "physicsx.copier.vcs",
 ]
 warn_return_any = false
 
@@ -174,15 +177,15 @@ markers = ["impure: needs network or is not 100% reproducible"]
 [tool.coverage.run]
 omit = [
   # Ignore deprecated modules
-  "copier/cli.py",
-  "copier/jinja_ext.py",
-  "copier/main.py",
-  "copier/subproject.py",
-  "copier/template.py",
-  "copier/tools.py",
-  "copier/types.py",
-  "copier/user_data.py",
-  "copier/vcs.py",
+  "physicsx/copier/cli.py",
+  "physicsx/copier/jinja_ext.py",
+  "physicsx/copier/main.py",
+  "physicsx/copier/subproject.py",
+  "physicsx/copier/template.py",
+  "physicsx/copier/tools.py",
+  "physicsx/copier/types.py",
+  "physicsx/copier/user_data.py",
+  "physicsx/copier/vcs.py",
 ]
 
 [tool.commitizen]
@@ -218,6 +221,9 @@ enabled = true
 
 [tool.hatch.version]
 source = "vcs"
+
+[tool.hatch.build.targets.wheel]
+packages = ["physicsx"]
 
 [build-system]
 requires = ["hatchling", "hatch-vcs"]

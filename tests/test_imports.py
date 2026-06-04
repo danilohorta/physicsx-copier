@@ -1,8 +1,8 @@
 import pytest
 import yaml
 
-import copier
-from copier._types import AnyByStrDict
+import physicsx.copier as copier
+from physicsx.copier._types import AnyByStrDict
 
 from .helpers import build_file_tree
 

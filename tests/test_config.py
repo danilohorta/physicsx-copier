@@ -10,11 +10,11 @@ import pytest
 from plumbum import local
 from pydantic import ValidationError
 
-import copier
-from copier._main import Worker
-from copier._template import DEFAULT_EXCLUDE, Task, Template, load_template_config
-from copier._types import AnyByStrDict
-from copier.errors import InvalidConfigFileError, MultipleConfigFilesError
+import physicsx.copier as copier
+from physicsx.copier._main import Worker
+from physicsx.copier._template import DEFAULT_EXCLUDE, Task, Template, load_template_config
+from physicsx.copier._types import AnyByStrDict
+from physicsx.copier.errors import InvalidConfigFileError, MultipleConfigFilesError
 
 from .helpers import BRACKET_ENVOPS_JSON, SUFFIX_TMPL, build_file_tree, git_init
 

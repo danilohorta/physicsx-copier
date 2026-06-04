@@ -6,8 +6,8 @@ from tempfile import gettempdir
 import pytest
 from plumbum import local
 
-from copier import run_copy, run_update
-from copier.errors import DirtyLocalWarning, ForbiddenPathError
+from physicsx.copier import run_copy, run_update
+from physicsx.copier.errors import DirtyLocalWarning, ForbiddenPathError
 
 from .helpers import build_file_tree, git
 

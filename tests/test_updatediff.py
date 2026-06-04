@@ -12,12 +12,12 @@ import pytest
 from inline_snapshot import snapshot
 from plumbum import local
 
-from copier._cli import CopierApp
-from copier._main import Worker, run_copy, run_update
-from copier._tools import normalize_git_path
-from copier._types import VcsRef
-from copier._user_data import load_answersfile_data
-from copier.errors import UserMessageError
+from physicsx.copier._cli import CopierApp
+from physicsx.copier._main import Worker, run_copy, run_update
+from physicsx.copier._tools import normalize_git_path
+from physicsx.copier._types import VcsRef
+from physicsx.copier._user_data import load_answersfile_data
+from physicsx.copier.errors import UserMessageError
 
 from .helpers import (
     BRACKET_ENVOPS_JSON,

@@ -3,8 +3,8 @@ from pathlib import Path
 
 import pytest
 
-import copier
-from copier.errors import MultipleYieldTagsError, UserMessageError, YieldTagInFileError
+import physicsx.copier as copier
+from physicsx.copier.errors import MultipleYieldTagsError, UserMessageError, YieldTagInFileError
 from tests.helpers import build_file_tree
 
 

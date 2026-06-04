@@ -3,7 +3,7 @@ import pytest
 from plumbum import local
 from pytest import TempPathFactory
 
-import copier
+import physicsx.copier as copier
 
 from .helpers import COPIER_PATH, Spawn, build_file_tree, expect_prompt, git
 

@@ -3,7 +3,7 @@ site_description: Library and command-line utility for rendering projects templa
 site_url: https://copier.readthedocs.io/
 repo_url: https://github.com/copier-org/copier
 repo_name: copier-org/copier
-watch: [copier]
+watch: [physicsx]
 
 nav:
   - Overview: "index.md"
@@ -93,10 +93,10 @@ plugins:
   - redirects:
       redirect_maps:
         "reference/cli.md": "reference/api.md"
-        "reference/errors.md": "reference/api.md#copier.errors"
+        "reference/errors.md": "reference/api.md#physicsx.copier.errors"
         "reference/jinja_ext.md": "reference/api.md"
         "reference/main.md": "reference/api.md"
-        "reference/settings.md": "reference/api.md#copier.settings"
+        "reference/settings.md": "reference/api.md#physicsx.copier.settings"
         "reference/subproject.md": "reference/api.md"
         "reference/template.md": "reference/api.md"
         "reference/tools.md": "reference/api.md"

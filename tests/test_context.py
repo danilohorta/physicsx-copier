@@ -6,7 +6,7 @@ from uuid import uuid4
 import pytest
 from plumbum import local
 
-import copier
+import physicsx.copier as copier
 
 from .helpers import build_file_tree, git_save
 

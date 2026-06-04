@@ -25,8 +25,8 @@ from pydantic_core.core_schema import ValidationInfo
 from pygments.lexers.data import JsonLexer, YamlLexer
 from questionary.prompts.common import Choice
 
-from copier._jinja_ext import UnsetError
-from copier._settings import SettingsModel
+from physicsx.copier._jinja_ext import UnsetError
+from physicsx.copier._settings import SettingsModel
 
 from ._tools import cast_to_bool, cast_to_str, force_str_end
 from ._types import (

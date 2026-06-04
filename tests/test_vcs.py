@@ -9,17 +9,17 @@ from packaging.version import Version
 from plumbum import local
 from pytest_gitconfig.plugin import GitConfig
 
-from copier import run_copy, run_update
-from copier._main import Worker
-from copier._user_data import load_answersfile_data
-from copier._vcs import (
+from physicsx.copier import run_copy, run_update
+from physicsx.copier._main import Worker
+from physicsx.copier._user_data import load_answersfile_data
+from physicsx.copier._vcs import (
     clone,
     get_git_version,
     get_latest_tag,
     get_repo,
     is_git_repo_root,
 )
-from copier.errors import DirtyLocalWarning, ShallowCloneWarning
+from physicsx.copier.errors import DirtyLocalWarning, ShallowCloneWarning
 
 from .helpers import build_file_tree, git, git_save
 
@@ -293,6 +293,6 @@ def test_get_git_version(git_version_output: str, expected_version: Version) -> 
         return git_version_output
 
     with mock.patch(
-        "copier._vcs.get_git", return_value=mock.MagicMock(side_effect=_mock_git)
+        "physicsx.copier._vcs.get_git", return_value=mock.MagicMock(side_effect=_mock_git)
     ):
         assert get_git_version() == expected_version

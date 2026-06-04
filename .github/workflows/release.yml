@@ -52,7 +52,7 @@ jobs:
     if: ${{ github.ref == 'refs/heads/master' || startsWith(github.ref, 'refs/tags/') }}
     environment:
       name: pypi-test
-      url: https://test.pypi.org/p/copier
+      url: https://test.pypi.org/p/physicsx-copier
     permissions:
       id-token: write
 
@@ -76,7 +76,7 @@ jobs:
     if: startsWith(github.ref, 'refs/tags/')
     environment:
       name: pypi
-      url: https://pypi.org/p/copier
+      url: https://pypi.org/p/physicsx-copier
     permissions:
       id-token: write
 

@@ -1,5 +1,5 @@
 # API reference
 
-## ::: copier
+## ::: physicsx.copier
 
-### ::: copier.errors
+### ::: physicsx.copier.errors

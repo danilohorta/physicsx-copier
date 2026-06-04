@@ -278,102 +278,6 @@ wheels = [
 ]
 
 [[package]]
-name = "copier"
-source = { editable = "." }
-dependencies = [
-    { name = "colorama" },
-    { name = "dunamai" },
-    { name = "funcy" },
-    { name = "jinja2" },
-    { name = "jinja2-copier-extension" },
-    { name = "packaging" },
-    { name = "pathspec" },
-    { name = "platformdirs" },
-    { name = "plumbum" },
-    { name = "pydantic" },
-    { name = "pygments" },
-    { name = "pyyaml" },
-    { name = "questionary" },
-    { name = "typing-extensions", marker = "python_full_version < '3.11'" },
-]
-
-[package.dev-dependencies]
-dev = [
-    { name = "codespell", extra = ["toml"] },
-    { name = "commitizen" },
-    { name = "inline-snapshot" },
-    { name = "mypy" },
-    { name = "pexpect" },
-    { name = "poethepoet" },
-    { name = "pre-commit" },
-    { name = "pytest" },
-    { name = "pytest-cov" },
-    { name = "pytest-gitconfig" },
-    { name = "pytest-xdist" },
-    { name = "ruff" },
-    { name = "rumdl" },
-    { name = "taplo" },
-    { name = "types-backports" },
-    { name = "types-colorama" },
-    { name = "types-pygments" },
-    { name = "types-pyyaml" },
-    { name = "typing-extensions" },
-]
-docs = [
-    { name = "markdown-exec" },
-    { name = "mkdocs-material" },
-    { name = "mkdocs-redirects" },
-    { name = "mkdocstrings", extra = ["python"] },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "colorama", specifier = ">=0.4.6" },
-    { name = "dunamai", specifier = ">=1.7.0" },
-    { name = "funcy", specifier = ">=1.17" },
-    { name = "jinja2", specifier = ">=3.1.5" },
-    { name = "jinja2-copier-extension", specifier = ">=0.2.0" },
-    { name = "packaging", specifier = ">=23.0" },
-    { name = "pathspec", specifier = ">=0.9.0" },
-    { name = "platformdirs", specifier = ">=4.3.6" },
-    { name = "plumbum", specifier = ">=1.6.9" },
-    { name = "pydantic", specifier = ">=2.4.2" },
-    { name = "pygments", specifier = ">=2.7.1" },
-    { name = "pyyaml", specifier = ">=5.3.1" },
-    { name = "questionary", specifier = ">=1.8.1" },
-    { name = "typing-extensions", marker = "python_full_version < '3.11'", specifier = ">=4.0.0,<5.0.0" },
-]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "codespell", extras = ["toml"], specifier = "==2.4.2" },
-    { name = "commitizen", specifier = "==4.16.3" },
-    { name = "inline-snapshot", specifier = "==0.34.0" },
-    { name = "mypy", specifier = "==2.1.0" },
-    { name = "pexpect", specifier = "==4.9.0" },
-    { name = "poethepoet", specifier = "==0.46.0" },
-    { name = "pre-commit", specifier = "==4.6.0" },
-    { name = "pytest", specifier = "==9.0.3" },
-    { name = "pytest-cov", specifier = "==7.1.0" },
-    { name = "pytest-gitconfig", specifier = "==0.9.0" },
-    { name = "pytest-xdist", specifier = "==3.8.0" },
-    { name = "ruff", specifier = "==0.15.15" },
-    { name = "rumdl", specifier = "==0.2.5" },
-    { name = "taplo", specifier = "==0.9.3" },
-    { name = "types-backports", specifier = "==0.1.3" },
-    { name = "types-colorama", specifier = "==0.4.15.20260508" },
-    { name = "types-pygments", specifier = "==2.20.0.20260518" },
-    { name = "types-pyyaml", specifier = "==6.0.12.20260518" },
-    { name = "typing-extensions", specifier = "==4.15.0" },
-]
-docs = [
-    { name = "markdown-exec", specifier = "==1.12.1" },
-    { name = "mkdocs-material", specifier = "==9.7.6" },
-    { name = "mkdocs-redirects", specifier = "==1.2.3" },
-    { name = "mkdocstrings", extras = ["python"], specifier = "==1.0.4" },
-]
-
-[[package]]
 name = "coverage"
 version = "7.14.1"
 source = { registry = "https://pypi.org/simple" }
@@ -1147,6 +1051,102 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/42/92/cc564bf6381ff43ce1f4d06852fc19a2f11d180f23dc32d9588bee2f149d/pexpect-4.9.0.tar.gz", hash = "sha256:ee7d41123f3c9911050ea2c2dac107568dc43b2d3b0c7557a33212c398ead30f", size = 166450, upload-time = "2023-11-25T09:07:26.339Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/9e/c3/059298687310d527a58bb01f3b1965787ee3b40dce76752eda8b44e9a2c5/pexpect-4.9.0-py2.py3-none-any.whl", hash = "sha256:7236d1e080e4936be2dc3e326cec0af72acf9212a7e1d060210e70a47e253523", size = 63772, upload-time = "2023-11-25T06:56:14.81Z" },
+]
+
+[[package]]
+name = "physicsx-copier"
+source = { editable = "." }
+dependencies = [
+    { name = "colorama" },
+    { name = "dunamai" },
+    { name = "funcy" },
+    { name = "jinja2" },
+    { name = "jinja2-copier-extension" },
+    { name = "packaging" },
+    { name = "pathspec" },
+    { name = "platformdirs" },
+    { name = "plumbum" },
+    { name = "pydantic" },
+    { name = "pygments" },
+    { name = "pyyaml" },
+    { name = "questionary" },
+    { name = "typing-extensions", marker = "python_full_version < '3.11'" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "codespell", extra = ["toml"] },
+    { name = "commitizen" },
+    { name = "inline-snapshot" },
+    { name = "mypy" },
+    { name = "pexpect" },
+    { name = "poethepoet" },
+    { name = "pre-commit" },
+    { name = "pytest" },
+    { name = "pytest-cov" },
+    { name = "pytest-gitconfig" },
+    { name = "pytest-xdist" },
+    { name = "ruff" },
+    { name = "rumdl" },
+    { name = "taplo" },
+    { name = "types-backports" },
+    { name = "types-colorama" },
+    { name = "types-pygments" },
+    { name = "types-pyyaml" },
+    { name = "typing-extensions" },
+]
+docs = [
+    { name = "markdown-exec" },
+    { name = "mkdocs-material" },
+    { name = "mkdocs-redirects" },
+    { name = "mkdocstrings", extra = ["python"] },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "colorama", specifier = ">=0.4.6" },
+    { name = "dunamai", specifier = ">=1.7.0" },
+    { name = "funcy", specifier = ">=1.17" },
+    { name = "jinja2", specifier = ">=3.1.5" },
+    { name = "jinja2-copier-extension", specifier = ">=0.2.0" },
+    { name = "packaging", specifier = ">=23.0" },
+    { name = "pathspec", specifier = ">=0.9.0" },
+    { name = "platformdirs", specifier = ">=4.3.6" },
+    { name = "plumbum", specifier = ">=1.6.9" },
+    { name = "pydantic", specifier = ">=2.4.2" },
+    { name = "pygments", specifier = ">=2.7.1" },
+    { name = "pyyaml", specifier = ">=5.3.1" },
+    { name = "questionary", specifier = ">=1.8.1" },
+    { name = "typing-extensions", marker = "python_full_version < '3.11'", specifier = ">=4.0.0,<5.0.0" },
+]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "codespell", extras = ["toml"], specifier = "==2.4.2" },
+    { name = "commitizen", specifier = "==4.16.3" },
+    { name = "inline-snapshot", specifier = "==0.34.0" },
+    { name = "mypy", specifier = "==2.1.0" },
+    { name = "pexpect", specifier = "==4.9.0" },
+    { name = "poethepoet", specifier = "==0.46.0" },
+    { name = "pre-commit", specifier = "==4.6.0" },
+    { name = "pytest", specifier = "==9.0.3" },
+    { name = "pytest-cov", specifier = "==7.1.0" },
+    { name = "pytest-gitconfig", specifier = "==0.9.0" },
+    { name = "pytest-xdist", specifier = "==3.8.0" },
+    { name = "ruff", specifier = "==0.15.15" },
+    { name = "rumdl", specifier = "==0.2.5" },
+    { name = "taplo", specifier = "==0.9.3" },
+    { name = "types-backports", specifier = "==0.1.3" },
+    { name = "types-colorama", specifier = "==0.4.15.20260508" },
+    { name = "types-pygments", specifier = "==2.20.0.20260518" },
+    { name = "types-pyyaml", specifier = "==6.0.12.20260518" },
+    { name = "typing-extensions", specifier = "==4.15.0" },
+]
+docs = [
+    { name = "markdown-exec", specifier = "==1.12.1" },
+    { name = "mkdocs-material", specifier = "==9.7.6" },
+    { name = "mkdocs-redirects", specifier = "==1.2.3" },
+    { name = "mkdocstrings", extras = ["python"], specifier = "==1.0.4" },
 ]
 
 [[package]]

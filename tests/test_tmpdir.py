@@ -2,8 +2,8 @@ from pathlib import Path
 
 import pytest
 
-from copier._cli import CopierApp
-from copier._main import run_copy, run_recopy, run_update
+from physicsx.copier._cli import CopierApp
+from physicsx.copier._main import run_copy, run_recopy, run_update
 
 from .helpers import build_file_tree, git
 

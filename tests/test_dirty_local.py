@@ -5,9 +5,9 @@ import pytest
 from plumbum import local
 from pytest_gitconfig.plugin import GitConfig
 
-import copier
-from copier._main import run_copy, run_update
-from copier.errors import DirtyLocalWarning, UserMessageError
+import physicsx.copier as copier
+from physicsx.copier._main import run_copy, run_update
+from physicsx.copier.errors import DirtyLocalWarning, UserMessageError
 
 from .helpers import DATA, PROJECT_TEMPLATE, build_file_tree, git
 

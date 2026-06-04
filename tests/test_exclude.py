@@ -4,9 +4,9 @@ from pathlib import Path
 
 import pytest
 
-from copier._main import run_copy
-from copier._template import DEFAULT_EXCLUDE
-from copier._types import StrOrPath
+from physicsx.copier._main import run_copy
+from physicsx.copier._template import DEFAULT_EXCLUDE
+from physicsx.copier._types import StrOrPath
 
 from .helpers import PROJECT_TEMPLATE, build_file_tree
 

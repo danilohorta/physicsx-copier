@@ -59,7 +59,7 @@ def copier_version() -> Version:
         return Version(__version__)
 
     # Get the installed package version otherwise, which is sometimes more specific
-    return Version(version("copier"))
+    return Version(version("physicsx-copier"))
 
 
 def printf(
