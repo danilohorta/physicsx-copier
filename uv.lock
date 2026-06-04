@@ -285,7 +285,7 @@ dependencies = [
     { name = "dunamai" },
     { name = "funcy" },
     { name = "jinja2" },
-    { name = "jinja2-ansible-filters" },
+    { name = "jinja2-copier-extension" },
     { name = "packaging" },
     { name = "pathspec" },
     { name = "platformdirs" },
@@ -332,7 +332,7 @@ requires-dist = [
     { name = "dunamai", specifier = ">=1.7.0" },
     { name = "funcy", specifier = ">=1.17" },
     { name = "jinja2", specifier = ">=3.1.5" },
-    { name = "jinja2-ansible-filters", specifier = ">=1.3.1" },
+    { name = "jinja2-copier-extension", specifier = ">=0.2.0" },
     { name = "packaging", specifier = ">=23.0" },
     { name = "pathspec", specifier = ">=0.9.0" },
     { name = "platformdirs", specifier = ">=4.3.6" },
@@ -659,16 +659,15 @@ wheels = [
 ]
 
 [[package]]
-name = "jinja2-ansible-filters"
-version = "1.3.2"
+name = "jinja2-copier-extension"
+version = "0.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jinja2" },
-    { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1a/27/fa186af4b246eb869ffca8ffa42d92b05abaec08c99329e74d88b2c46ec7/jinja2-ansible-filters-1.3.2.tar.gz", hash = "sha256:07c10cf44d7073f4f01102ca12d9a2dc31b41d47e4c61ed92ef6a6d2669b356b", size = 16945, upload-time = "2022-06-30T14:08:50.775Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/06/25/1c80611fcaae29a4e8ed0a5a8be1e1b63846ac86d245312bb4b6df3d4f90/jinja2_copier_extension-0.2.0.tar.gz", hash = "sha256:ef97edcb2187d5a07dc4517e530cbc147857afac57a5d9d004666df120d8d353", size = 13712, upload-time = "2025-11-20T21:01:28.315Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/72/b9/313e8f2f2e9517ae050a692ae7b3e4b3f17cc5e6dfea0db51fe14e586580/jinja2_ansible_filters-1.3.2-py3-none-any.whl", hash = "sha256:e1082f5564917649c76fed239117820610516ec10f87735d0338688800a55b34", size = 18975, upload-time = "2022-06-30T14:08:49.571Z" },
+    { url = "https://files.pythonhosted.org/packages/a1/8a/435fc5f347cfde7ee8b95b8b5ed2a2d353e3b4a2b244332b6eef9c68a5c1/jinja2_copier_extension-0.2.0-py3-none-any.whl", hash = "sha256:8f103cf376e9a1078843d6f8be8caa52c948fd8d3409eab7188bc1c9045e2675", size = 18467, upload-time = "2025-11-20T21:01:26.764Z" },
 ]
 
 [[package]]

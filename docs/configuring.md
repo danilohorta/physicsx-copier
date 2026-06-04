@@ -1192,10 +1192,9 @@ filters, global variables and functions, or tags to the environment.
 
 The following extensions are _always_ loaded:
 
-- [`jinja2_ansible_filters.AnsibleCoreFiltersExtension`](https://gitlab.com/dreamer-labs/libraries/jinja2-ansible-filters/):
-    this extension adds most of the
-    [Ansible filters](https://docs.ansible.com/ansible/2.3/playbooks_filters.html) to
-    the environment.
+- [`jinja2_copier_extension.CopierExtension`](https://github.com/copier-org/jinja2-copier-extension):
+    this extension adds a collection of Ansible-inspired filters to the environment,
+    such as `to_nice_yaml`, `to_nice_json`, `hash`, and `ans_random`.
 
 You don't need to tell your template users to install these extensions: Copier depends
 on them, so they are always installed when Copier is installed.

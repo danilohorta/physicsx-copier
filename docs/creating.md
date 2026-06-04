@@ -75,8 +75,8 @@ their usage.
 
 In addition to
 [all the features Jinja supports](https://jinja.palletsprojects.com/en/3.1.x/templates/),
-Copier provides all functions and filters from
-[jinja2-ansible-filters](https://gitlab.com/dreamer-labs/libraries/jinja2-ansible-filters/).
+Copier provides all filters from
+[jinja2-copier-extension](https://github.com/copier-org/jinja2-copier-extension).
 This includes the `to_nice_yaml` filter, which is used extensively in our context.
 
 ## Variables (global)
